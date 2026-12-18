@@ -100,3 +100,10 @@ body {
   filter: invert(1);
 }
 */
+
+@media (min-width: 992px) {
+  .navbar .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* Removes any tiny gap so hover doesn't drop */
+  }
+}

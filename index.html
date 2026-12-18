@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Bootstrap Component 1: Navbar (collapses to hamburger on mobile) -->
@@ -16,10 +18,11 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.html">
-          <img src="assets/logo.png" alt="Luma Living Logo" width="64" height="64" class="me-2 rounded">
+          <img src="assets/logo.png" alt="Luma Living Logo" width="32" height="32" class="me-2 rounded">
           Luma Living
         </a>
-        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
@@ -27,12 +30,29 @@
             <li class="nav-item">
               <a class="nav-link active" aria-current="page" href="index.html">Home</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="product-sofa.html">Kova Sofa</a>
+
+            <!-- Sofas Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Sofas
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="product-sofa.html">Kova Sofa</a></li>
+              </ul>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="product-table.html">Nori Coffee Table</a>
+
+            <!-- Tables Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Tables
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="product-table.html">Nori Coffee Table</a></li>
+              </ul>
             </li>
+
             <li class="nav-item">
               <a class="nav-link" href="contact.html">Contact Us</a>
             </li>
@@ -47,7 +67,8 @@
     <section id="hero-carousel" class="carousel slide" data-bs-ride="carousel" aria-label="Featured Furniture">
       <div class="carousel-inner">
         <div class="carousel-item active">
-          <img src="assets/hero-living.jpg" class="d-block w-100 hero-slide-img" alt="Minimalist compact living room setup">
+          <img src="assets/hero-living.jpg" class="d-block w-100 hero-slide-img"
+            alt="Minimalist compact living room setup">
           <div class="carousel-caption bg-dark bg-opacity-50 rounded p-3">
             <h1>Furniture Designed for Compact Homes</h1>
             <p>Space-saving comfort crafted for modern Singapore living.</p>
@@ -125,4 +146,5 @@
   <!-- Bootstrap 5.3 JS Bundle (Only Bootstrap JS) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
